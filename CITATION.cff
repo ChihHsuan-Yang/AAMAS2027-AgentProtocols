@@ -31,5 +31,6 @@ preferred-citation:
     - family-names: Yan
       given-names: Feng
   year: 2026
-  notes: "Preprint"
-  url: "https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/"
+  notes: "arXiv preprint 2611.03931"
+  doi: "10.48550/arXiv.2611.03931"
+  url: "https://arxiv.org/abs/2611.03931"

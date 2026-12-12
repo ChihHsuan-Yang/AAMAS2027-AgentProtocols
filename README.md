@@ -1,6 +1,6 @@
-# Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems
+# Do AI Agents Really Need Specialized Roles?
 
-**Preprint · 2026**
+**Companion paper** · [Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems](https://arxiv.org/abs/2611.03931) · arXiv preprint, 2026
 
 [![Project page](https://img.shields.io/badge/Project-Page-1f6f8b)](https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/)
 [![Paper](https://img.shields.io/badge/Paper-PDF-333333)](https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/paper.pdf)
@@ -14,7 +14,9 @@ Chih-Hsuan Yang¹\*, Xinyang Li²\*, Rajeev Thakur¹, Feng Yan²<br>
 
 ---
 
-**Roles govern decision rights and feedback access.** Roles allocate decisions as well as work. We compare a Planner–Executor–Reviewer team with and without role instructions, holding the agents, topology, call budget and ground-truth evaluator fixed. Removing roles largely eliminates specialization without lowering first-pass accuracy. After a failed answer, the role-free team recovers more often across five model–benchmark settings with feedback available to both teams. Submission logs show that the role-structured Reviewer often withholds approval, reducing opportunities for correction. In one exploratory intervention on 400 Omni-MATH problems with gemma-4, keeping the role prompts but forcing submission every cycle raises recovery from 0.198 to 0.613; the paired comparison detects no difference from the role-free team. The takeaway: evaluate who may submit, who receives feedback, and whether the team recovers—not just whether agents follow their roles. These findings concern systems with reliable external feedback.
+Who should decide when a team of LLM agents submits an answer? This repository compares planner, executor and reviewer instructions with a shared prompt for all three agents. Removing role instructions largely erased the division of work while preserving observed first-pass accuracy. After an incorrect first answer, the role-free team recovered more often in all five tested model–benchmark settings when both teams could receive external feedback. That recovery comparison was exploratory.
+
+Use the released analyses to compare submitted answers, delivered verdicts and repairs under a matched call budget. [Reproduce the tables offline](#reproducing-the-paper), [map a figure to its source](docs/reproduction/paper_artifact_matrix.md) or [cite the paper](#citation).
 
 <details>
 <summary><b>Abstract</b></summary>
@@ -89,8 +91,12 @@ SciBench.
 | Omni-MATH: forced submission | 400 | — | — |
 | SciBench: RS, RF, RF⁻ | 574 | 574 | — |
 
-The RS-versus-RF contrast was pre-registered as secondary; the
-pre-registered primary endpoint is null and is reported in the supplement.
+The role-structured versus feedback-withheld comparison was preregistered as
+a secondary, exploratory analysis. The feedback-enabled control was added
+after the frozen campaign, with its design recorded before its data were
+collected. The recovery comparison using that control is exploratory
+(§4.1 and §5.2). The preregistered primary endpoint is null and is
+reported in the supplement.
 The evaluator, `gpt-oss-120b`, is also one of the actors. Each cell is one
 realized run at temperature 0. The two gemma-4 RF cells were run twice, and
 gemma-4's RS cell was re-run on 400 problems as a drift check; both are in
@@ -261,6 +267,10 @@ docs/           artifact matrix and README figures
 - [RF control design](experiments/BF_CONTROL.md): the post-freeze condition, written before its data existed
 - [Table provenance](paper/tables/README.md): input, denominator and caveats of every generated table
 
+## Related research
+
+[Precise but Uncoupled](https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/) asks whether a solver acts on a useful critique. Here, the submission decision determines whether the team can obtain an external verdict in the first place. [Explore the four-paper research agenda](https://chihhsuan-yang.github.io/projects/#agent-design).
+
 ## Citation
 
 The canonical BibTeX entry is
@@ -274,8 +284,10 @@ title, authors and year.
     title = {Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems},
     author = {Yang, Chih-Hsuan and Li, Xinyang and Thakur, Rajeev and Yan, Feng},
     year = {2026},
-    note = {Preprint},
-    url = {https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/}
+    eprint = {2611.03931},
+    archivePrefix = {arXiv},
+    doi = {10.48550/arXiv.2611.03931},
+    url = {https://arxiv.org/abs/2611.03931}
 }
 ```
 
