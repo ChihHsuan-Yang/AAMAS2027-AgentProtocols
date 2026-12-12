@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Beyond Division of Labor | How Roles Shape Feedback and Recovery in Multi-Agent Systems (Preprint 2026)</title>
-<meta name="description" content="Roles allocate decisions as well as work. Submission policies shape access to external feedback and recovery after failure in multi-agent systems.">
+<title>Do AI Agents Need Specialized Roles? | Beyond Division of Labor</title>
+<meta name="description" content="Do LLM agents need specialized roles? Experiments on role assignment trace how reviewer approval affects feedback and recovery after an incorrect answer.">
 <meta name="author" content="Chih-Hsuan Yang, Xinyang Li, Rajeev Thakur, Feng Yan">
 <meta name="keywords" content="multi-agent systems,LLM agents,role specialization,division of labor,feedback,failure recovery,Planner-Executor-Reviewer,Chih-Hsuan Yang,Bella Yang,Argonne National Laboratory,University of Houston">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -14,22 +14,24 @@
 <meta name="citation_author" content="Li, Xinyang">
 <meta name="citation_author" content="Thakur, Rajeev">
 <meta name="citation_author" content="Yan, Feng">
-<meta name="citation_publication_date" content="2026/10">
+<meta name="citation_publication_date" content="2026/11/02">
+<meta name="citation_doi" content="10.48550/arXiv.2611.03931">
+<meta name="citation_arxiv_id" content="2611.03931">
 <meta name="citation_pdf_url" content="https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/paper.pdf">
 <link rel="canonical" href="https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Beyond Division of Labor">
-<meta property="og:title" content="Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems">
-<meta property="og:description" content="Without role prompts, every agent answers (0.000 → 0.974) yet first-pass accuracy holds. With feedback open to both teams, the role-free team recovers more in 5 of 5 settings.">
+<meta property="og:title" content="Do AI Agents Need Specialized Roles? | Beyond Division of Labor">
+<meta property="og:description" content="Do LLM agents need specialized roles? Experiments on role assignment trace how reviewer approval affects feedback and recovery after an incorrect answer.">
 <meta property="og:url" content="https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/">
 <meta property="og:image" content="https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/assets/overview.png">
 <meta property="og:image:alt" content="First-pass accuracy, failure recovery and evaluator feedback in role-structured and role-free teams.">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems">
-<meta name="twitter:description" content="Without role prompts, every agent answers (0.000 → 0.974) yet first-pass accuracy holds. With feedback open to both teams, the role-free team recovers more in 5 of 5 settings.">
+<meta name="twitter:title" content="Do AI Agents Need Specialized Roles? | Beyond Division of Labor">
+<meta name="twitter:description" content="Do LLM agents need specialized roles? Experiments on role assignment trace how reviewer approval affects feedback and recovery after an incorrect answer.">
 <meta name="twitter:image" content="https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/assets/overview.png">
 <meta name="twitter:image:alt" content="First-pass accuracy, recovery after a failed first answer, and how each team spends its six-cycle budget.">
 
@@ -73,7 +75,8 @@ p { margin:0 0 16px; }
 .citation p { font-size:15px; }
 details { border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:12px 0; }
 summary { cursor:pointer; font-size:14px; padding:3px 0; }
-.full-abstract { margin-top:22px; } .full-abstract p { margin:12px 0 4px; }
+.paper-name { margin:0 auto 11px; max-width:750px; font:18px/1.4 Georgia,serif; text-wrap:balance; }
+.question-intro { max-width:800px; margin:0 auto; padding:4px 24px 16px; }
 pre { white-space:pre-wrap; overflow-wrap:anywhere; font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace; margin:20px 0; }
 .copy { font:inherit; font-size:13px; padding:7px 12px; background:transparent; color:var(--ink); border:1px solid var(--rule); border-radius:4px; cursor:pointer; }
 .copy-status { font-size:13px; margin-left:12px; color:var(--muted); }
@@ -122,7 +125,9 @@ dialog.full.zoom .full-stage img { max-width:none; max-height:none; width:1600px
    "mainEntityOfPage": "https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/",
    "image": "https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/assets/overview.png",
    "abstract": "Roles in multi-agent large language model (LLM) systems allocate decisions as well as work. In a Planner–Executor–Reviewer team, the Reviewer's approval can determine when the team submits an answer and receives corrective feedback. We study both functions by varying role instructions while holding agents, topology, call budget, and ground-truth evaluator constant, using three open-weight models on Omni-MATH and two on SciBench. Removing roles largely eliminates functional specialization without lowering first-pass accuracy. After a failed first answer, however, submission decisions matter: a role-structured Reviewer often withholds approval, so its team submits less often and receives fewer evaluator verdicts. In an exploratory comparison with feedback available to both teams, the role-free team recovers more often across all five model–benchmark settings. Two further analyses support the importance of feedback opportunities. In a post hoc comparison at equal numbers of verdicts, the pooled recovery difference is small (role-structured minus role-free: +0.009, 95% interval [-0.014,+0.033]). In an exploratory intervention on 400 Omni-MATH problems with gemma-4, keeping the role prompts but forcing submission in every cycle raises recovery from 0.198 to 0.613; the paired comparison detects no difference from the role-free team. The takeaway is to evaluate roles through recovery after failure as well as specialization. For systems with reliable external feedback, this requires measuring who may submit, how often the team receives feedback, and which agents can act on it.",
-   "datePublished": "2026-10",
+   "datePublished": "2026-11-02",
+   "@id": "https://doi.org/10.48550/arXiv.2611.03931",
+   "sameAs": "https://arxiv.org/abs/2611.03931",
    "keywords": [
     "LLM agents",
     "multi-agent systems",
@@ -180,55 +185,64 @@ dialog.full.zoom .full-stage img { max-width:none; max-height:none; width:1600px
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="hero" id="top">
-  <p class="venue">Preprint 2026</p>
-  <h1>Beyond Division of Labor</h1>
-  <p class="subtitle">How Roles Shape Feedback and Recovery in Multi-Agent Systems</p>
+  <p class="venue">arXiv preprint · 2026</p>
+  <h1>Do AI Agents Really Need Specialized Roles?</h1>
+  <p class="subtitle">How role assignment changes who can request feedback after a wrong answer.</p>
+  <p class="paper-name">Paper · <a href="https://arxiv.org/abs/2611.03931">Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems</a></p>
   <p class="authors">
       <span class="au"><a class="aulink" href="https://chihhsuan-yang.github.io/" title="Chih-Hsuan (Bella) Yang — personal research homepage">Chih-Hsuan Yang</a><sup>1*</sup></span><span class="sep">, </span><span class="au">Xinyang Li<sup>2*</sup></span><span class="sep">, </span><span class="au">Rajeev Thakur<sup>1</sup></span><span class="sep">, </span><span class="au">Feng Yan<sup>2</sup></span>
     </p>
   <p class="affiliations"><span><sup>1</sup> Argonne National Laboratory</span><span><sup>2</sup> University of Houston</span><span><sup>*</sup> Equal contribution</span></p>
   <nav class="resources" aria-label="Paper resources">
-    <!-- Replace each span with <a class="resource" href="...">…</a> when the link is public. -->
     <a class="resource" href="paper.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h4M10 12h5M10 16h5"/></svg>Paper</a>
-    <a class="resource" href="supplement.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"/><path d="M9 11h6M9 15h6M9 7h3"/></svg>Supplement</a>
     <a class="resource" href="https://github.com/ChihHsuan-Yang/AAMAS2027-AgentProtocols"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16"/></svg>Code</a>
-    <a class="resource" href="https://huggingface.co/datasets/AgentsSci/AAMAS2027-Roles"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg>Dataset</a>
+    <a class="resource" href="https://huggingface.co/datasets/AgentsSci/AAMAS2027-Roles"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg>Data</a>
+    <a class="resource" href="#cite">Cite</a>
   </nav>
 </header>
 <main id="main">
+  <div class="question-intro">
+    <p>If a reviewer can withhold an answer, the team may spend another round discussing a mistake before an evaluator ever sees it. We compared planner, executor and reviewer prompts with one shared prompt, keeping the agents, their turn order, call budget and evaluator fixed.</p>
+  </div>
   <section class="overview" id="finding" aria-label="Research overview">
     <figure>
-      <a class="figure-link" href="assets/figure-full.png" data-full-figure aria-label="Open Figure 1 at full resolution">
+      <a class="figure-link" href="assets/figure-full.png" data-full-figure aria-label="Open the research overview at full resolution">
         <picture>
           <source media="(max-width: 640px)" srcset="assets/mobile.png 800w, assets/figure-full.png 1600w" sizes="calc(100vw - 48px)" width="800" height="971">
           <img src="assets/overview.png" srcset="assets/overview.png 1080w, assets/overview-large.png 2160w" sizes="(max-width: 1128px) calc(100vw - 48px), 1080px" width="1080" height="408" alt="Left: first-pass accuracy is about equal with and without roles (A), while recovery after a failed first answer is highest for the role-free team with feedback (B). Top right: one deliberation cycle, in which only the Reviewer’s approval sends an answer to the evaluator. Bottom right: gemma-4’s role-structured team spends most of its six cycles without submitting; forcing a submission every cycle uses the budget on submissions (C)." fetchpriority="high">
         </picture>
       </a>
       <a class="figure-full" href="assets/figure-full.png" data-full-figure>View full-size figure ↗</a>
-      <figcaption>Removing roles does not lower first-pass accuracy. Roles also change when the team asks to be corrected.<span class="figure-note">Only the Reviewer’s approval sends an answer to the evaluator. Recovery is oracle-assisted; forced submission is one exploratory run on 400 problems.</span></figcaption>
+      <figcaption>In these teams, removing role instructions preserved observed first-pass accuracy. After failure, the role-structured reviewer approved fewer submissions.<span class="figure-note">Figures 1–2. Recovery is the fraction of each condition’s initially wrong trajectories that finished correct. Panel C shows Gemma-4 on Omni-MATH. Forced submission was tested in one exploratory run.</span></figcaption>
     </figure>
   </section>
+  <section class="reading" aria-labelledby="findings-title">
+    <h2 id="findings-title">What changed when all three agents shared a prompt?</h2>
+    <p>With a shared prompt, agents often each offered their own answer. First-pass accuracy held up on the tested math and science problems. In the exploratory comparison where both teams could receive feedback, the role-free team recovered more often in all five model–benchmark settings (Table 2).</p>
+    <p>A correct answer was available to the external evaluator, which could return a repair hint after a failed submission. When evaluating a role assignment in a system with that capability, count submissions and delivered verdicts as well as available calls. The study leaves open how the same teams would recover with an unreliable evaluator.</p>
+  </section>
   <section class="reading" id="abstract" aria-labelledby="about-title">
-    <h2 id="about-title">Roles govern decision rights and feedback access</h2>
-    <p>Roles allocate decisions as well as work. We compare a Planner–Executor–Reviewer team with and without role instructions, holding the agents, topology, call budget and ground-truth evaluator fixed. Removing roles largely eliminates specialization without lowering first-pass accuracy. After a failed answer, the role-free team recovers more often across five model–benchmark settings with feedback available to both teams. Submission logs show that the role-structured Reviewer often withholds approval, reducing opportunities for correction. In one exploratory intervention on 400 Omni-MATH problems with gemma-4, keeping the role prompts but forcing submission every cycle raises recovery from 0.198 to 0.613; the paired comparison detects no difference from the role-free team. The takeaway: evaluate who may submit, who receives feedback, and whether the team recovers—not just whether agents follow their roles. These findings concern systems with reliable external feedback.</p>
-    <details class="full-abstract">
-      <summary>Full abstract</summary>
-      <p>Roles in multi-agent large language model (LLM) systems allocate decisions as well as work. In a Planner–Executor–Reviewer team, the Reviewer&#x27;s approval can determine when the team submits an answer and receives corrective feedback. We study both functions by varying role instructions while holding agents, topology, call budget, and ground-truth evaluator constant, using three open-weight models on Omni-MATH and two on SciBench. Removing roles largely eliminates functional specialization without lowering first-pass accuracy. After a failed first answer, however, submission decisions matter: a role-structured Reviewer often withholds approval, so its team submits less often and receives fewer evaluator verdicts. In an exploratory comparison with feedback available to both teams, the role-free team recovers more often across all five model–benchmark settings. Two further analyses support the importance of feedback opportunities. In a post hoc comparison at equal numbers of verdicts, the pooled recovery difference is small (role-structured minus role-free: +0.009, 95% interval [-0.014,+0.033]). In an exploratory intervention on 400 Omni-MATH problems with gemma-4, keeping the role prompts but forcing submission in every cycle raises recovery from 0.198 to 0.613; the paired comparison detects no difference from the role-free team. The takeaway is to evaluate roles through recovery after failure as well as specialization. For systems with reliable external feedback, this requires measuring who may submit, how often the team receives feedback, and which agents can act on it.</p>
-    </details>
-    <!-- Turn these into links when available, e.g. <a href="...">Supplementary material ↗</a> -->
-    <p class="detail-links"><a href="supplement.pdf">Supplementary material ↗</a><a href="https://github.com/ChihHsuan-Yang/AAMAS2027-AgentProtocols/blob/main/docs/REPRODUCIBILITY.md">Experiment reproduction guide ↗</a></p>
+    <h2 id="about-title">Abstract</h2>
+    <p>Roles in multi-agent large language model (LLM) systems allocate decisions as well as work. In a Planner–Executor–Reviewer team, the Reviewer&#x27;s approval can determine when the team submits an answer and receives corrective feedback. We study both functions by varying role instructions while holding agents, topology, call budget, and ground-truth evaluator constant, using three open-weight models on Omni-MATH and two on SciBench. Removing roles largely eliminates functional specialization without lowering first-pass accuracy. After a failed first answer, however, submission decisions matter: a role-structured Reviewer often withholds approval, so its team submits less often and receives fewer evaluator verdicts. In an exploratory comparison with feedback available to both teams, the role-free team recovers more often across all five model–benchmark settings. Two further analyses support the importance of feedback opportunities. In a post hoc comparison at equal numbers of verdicts, the pooled recovery difference is small (role-structured minus role-free: +0.009, 95% interval [-0.014,+0.033]). In an exploratory intervention on 400 Omni-MATH problems with gemma-4, keeping the role prompts but forcing submission in every cycle raises recovery from 0.198 to 0.613; the paired comparison detects no difference from the role-free team. The takeaway is to evaluate roles through recovery after failure as well as specialization. For systems with reliable external feedback, this requires measuring who may submit, how often the team receives feedback, and which agents can act on it.</p>
+    <p class="detail-links"><a href="supplement.pdf">Supplementary material ↗</a><a href="https://arxiv.org/abs/2611.03931">arXiv record ↗</a><a href="https://github.com/ChihHsuan-Yang/AAMAS2027-AgentProtocols/blob/main/docs/REPRODUCIBILITY.md">Experiment reproduction guide ↗</a></p>
+  </section>
+  <section class="reading" aria-labelledby="related-title">
+    <h2 id="related-title">Who can request feedback, and who uses it?</h2>
+    <p><a href="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/">Precise but Uncoupled</a> studies whether a solver repairs an answer after a useful critique. <a href="https://chihhsuan-yang.github.io/AAAI_Wrong-but-Useful/">Wrong but Useful</a> measures what an individual message contributes to a later answer. Explore <a href="https://chihhsuan-yang.github.io/projects/#agent-design">four design decisions for LLM agents</a>.</p>
   </section>
   <section class="reading citation" id="cite" aria-labelledby="cite-title">
     <div class="section-heading"><h2 id="cite-title">Citation</h2><a href="citation.bib">Download BibTeX ↗</a></div>
-    <p>Chih-Hsuan Yang, Xinyang Li, Rajeev Thakur, and Feng Yan. <em>Preprint, 2026.</em></p>
+    <p>Chih-Hsuan Yang, Xinyang Li, Rajeev Thakur, and Feng Yan. <em>Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems.</em> <a href="https://arxiv.org/abs/2611.03931">arXiv:2611.03931</a> (2026).</p>
     <details id="bibtex-details">
       <summary>BibTeX</summary>
       <pre id="bibtex"><code>@misc{yang2026beyond,
     title = {Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems},
     author = {Yang, Chih-Hsuan and Li, Xinyang and Thakur, Rajeev and Yan, Feng},
     year = {2026},
-    note = {Preprint},
-    url = {https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/}
+    eprint = {2611.03931},
+    archivePrefix = {arXiv},
+    doi = {10.48550/arXiv.2611.03931},
+    url = {https://arxiv.org/abs/2611.03931}
 }</code></pre>
       <button type="button" class="copy" data-copy="bibtex">Copy BibTeX</button><span class="copy-status" role="status" aria-live="polite"></span>
     </details>
@@ -238,7 +252,7 @@ dialog.full.zoom .full-stage img { max-width:none; max-height:none; width:1600px
   <p>This research used resources of the Argonne Leadership Computing Facility, a U.S. Department of Energy Office of Science user facility operated under Contract No. DE-AC02-06CH11357. The work of the University of Houston coauthors was supported in part by the National Science Foundation under grants CAREER-2305491 and CNS-2504762.</p>
   <div class="footer-links"><span><a href="https://chihhsuan-yang.github.io/">Research homepage</a> · <a href="https://www.linkedin.com/in/chih-hsuan-yang-isu/">LinkedIn</a> · <a href="mailto:bellayang@anl.gov">Contact</a></span><a href="#top">Back to top ↑</a></div>
 </footer>
-<dialog class="full" id="full-figure" aria-label="Figure 1 at full size"><div class="full-bar"><span class="full-title">Figure 1</span><span class="full-actions"><button type="button" class="full-zoom" aria-pressed="false">Actual size</button><a class="full-tab" href="assets/figure-full.png" target="_blank" rel="noopener">Open in new tab ↗</a><button type="button" class="full-close" aria-label="Close">×</button></span></div><div class="full-stage" tabindex="-1"><img src="assets/figure-full.png" width="1600" height="1942" alt="Figure 1 of the paper at full size: panels A, B and C stacked."></div><p class="full-hint">Click the figure to switch between fit and actual size. Press Esc to close.</p></dialog>
+<dialog class="full" id="full-figure" aria-label="Research overview at full size"><div class="full-bar"><span class="full-title">Research overview</span><span class="full-actions"><button type="button" class="full-zoom" aria-pressed="false">Actual size</button><a class="full-tab" href="assets/figure-full.png" target="_blank" rel="noopener">Open in new tab ↗</a><button type="button" class="full-close" aria-label="Close">×</button></span></div><div class="full-stage" tabindex="-1"><img src="assets/figure-full.png" width="1600" height="1942" alt="Research overview at full size: panels A, B and C stacked."></div><p class="full-hint">Click the figure to switch between fit and actual size. Press Esc to close.</p></dialog>
 <script>
 /* Optional citation convenience. Links and content work without JavaScript. */
 (function () {
